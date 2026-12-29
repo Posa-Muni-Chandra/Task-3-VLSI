@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (source row T08),1,1,PASS,"Executed Python reference model: reset=0, enable=1, input_a=1, input_b=1; observed output=1."
+T02,Missing input (input_a omitted),Reject input,"Rejected: Missing input: reset, enable, input_a and input_b are required.",PASS,Executed Python validation harness with input_a=None; missing-input guard raised ValueError.
+T03,Constraint violation (input_a=2),Reject input,"Rejected: Constraint violation: reset, enable, input_a and input_b must be binary (0 or 1).",PASS,Executed Python validation harness with input_a=2; binary-domain guard raised ValueError.

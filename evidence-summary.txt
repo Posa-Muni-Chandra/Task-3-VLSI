@@ -1,0 +1,5 @@
+Evidence included:
+1. results/all-16-case-results.csv — executed Python reference-model results for all 16 supplied rows.
+2. results/validation-results.csv — normal, missing-input, and invalid-domain cases with expected/observed/evidence.
+3. results/run-log.txt — execution summary and explicit HDL simulator limitation.
+No waveform screenshot is included because an HDL simulator was unavailable during preparation.

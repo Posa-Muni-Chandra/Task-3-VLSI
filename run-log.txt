@@ -1,0 +1,13 @@
+TASK 03 - EXECUTION LOG
+Python reference simulation: EXECUTED
+Input rows: 16
+Matching expected outputs: 16/16
+Mismatches: 0
+
+T01: PASS; expected=1; observed=1
+T02: PASS; expected=Reject input; observed=Rejected: Missing input: reset, enable, input_a and input_b are required.
+T03: PASS; expected=Reject input; observed=Rejected: Constraint violation: reset, enable, input_a and input_b must be binary (0 or 1).
+
+HDL simulator status: NOT EXECUTED. Icarus Verilog/vvp are not installed in this environment.
+The Verilog RTL and self-checking testbench are included and ready for Icarus Verilog or EDA Playground.
+No HDL waveform or simulator run is claimed.
